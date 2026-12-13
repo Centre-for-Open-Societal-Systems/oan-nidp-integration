@@ -1,0 +1,23 @@
+[project]
+name = "openg2p-farmer-profile-dedup"
+version = "0.1.0"
+description = "Standalone Farmer Profile national ID deduplication service"
+requires-python = ">=3.11"
+# Exact versions for the Docker image live in requirements.lock.txt
+# (regenerate with scripts/update_lock.py). The two pins below are deliberate:
+# FastAPI is the version this service is tested on, SQLAlchemy the version
+# production has been running.
+dependencies = [
+    "fastapi==0.137.1",
+    "uvicorn[standard]",
+    "httpx",
+    "pydantic-settings",
+    "sqlalchemy[asyncio]==2.0.54",
+    "asyncpg",
+    "Pillow",
+    "pyjwt[crypto]",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
