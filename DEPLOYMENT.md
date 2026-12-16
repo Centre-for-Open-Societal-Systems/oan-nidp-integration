@@ -1,5 +1,7 @@
 # Building the image
 
+CI (Jenkins), the ECR image and the deployment to dev and staging: [docs/CI_AND_DEPLOYMENT.md](docs/CI_AND_DEPLOYMENT.md).
+
 ## What a build does
 
 1. `pip install -r requirements.lock.txt`: every third-party package at an exact
